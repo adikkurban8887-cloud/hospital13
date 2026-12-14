@@ -4,7 +4,7 @@ const http = require("http"), fs = require("fs"), path = require("path");
 const { WebSocketServer } = require("ws");
 
 const PORT = process.env.PORT || 3000;
-const PUB = path.join(__dirname, "public");
+const PUB = __dirname;
 const MAX_PLAYERS = 4, MAX_ROOMS = 200, MAX_MSG_PER_SEC = 80;
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".ico": "image/x-icon" };
 
